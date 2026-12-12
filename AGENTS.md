@@ -1,6 +1,6 @@
 # Website
 
-TODO(Pranav): one paragraph on what this repo is for. The repo is empty so far.
+TODO(lead): one paragraph on what this repo is for. The repo is empty so far.
 
 Org context: read https://github.com/ROMAGroup/About/blob/main/AGENTS.md first.
 How to work: https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/AGENTS.md
